@@ -24,3 +24,11 @@ The preparation step converts line-delimited records to a JSON document. Do not 
 Create a fresh virtual environment and review [requirments.txt](requirments.txt). Supply your own settings through private environment variables. Avoid reusing a checked-in virtual environment or credentials.
 
 Start with saved HTML and a few permitted records. Check that each profile URL identifies the expected person and that missing fields remain empty. Compare unique URLs before and after enrichment to catch dropped or duplicated profiles. Keep contact details out of public fixtures and logs.
+
+## Measure coverage
+
+Use the source profile URL to compare stages. Record the total number of input rows, distinct URLs, successfully parsed profiles and failed pages separately. An empty optional field is different from a profile that never loaded.
+
+---
+
+**Topics** · [python](https://github.com/topics/python) · [data-pipeline](https://github.com/topics/data-pipeline) · [beautifulsoup](https://github.com/topics/beautifulsoup) · [jsonl](https://github.com/topics/jsonl)
